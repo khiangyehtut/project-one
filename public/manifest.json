@@ -1,0 +1,16 @@
+{
+  "name": "Myanmar 2D 3D",
+  "short_name": "MM 2D 3D",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFD400",
+  "theme_color": "#FFD400",
+  "description": "Live Myanmar 2D / 3D lottery results, history, statistics, and calendar.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect width='96' height='96' rx='20' fill='%23FFD400'/><text x='50%' y='62%' font-family='Arial' font-size='42' font-weight='800' text-anchor='middle' fill='%231c1c1e'>2D</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
